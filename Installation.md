@@ -1,5 +1,3 @@
-### Installation
-
 1. Please install the appropriate TensorFlow package:
    * [`pip install tensorflow-gpu==1.4`][tf-pypi-gpu] for TensorFlow with GPU support
    * [`pip install tensorflow==1.4`][tf-pypi] for CPU-only TensorFlow
