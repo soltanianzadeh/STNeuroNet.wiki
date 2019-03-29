@@ -17,7 +17,7 @@ or for CPU-only TensorFlow
 pip install tensorflow==1.4 --ignore-installed
 ```
 ```
-pip install stneuronet
+pip install niftynet==0.2.0.post1
 ```
 
 **3.** Be sure to have MATLAB Runtime 9.3 installed before going to step 4. ([installation link][runtime-link])
@@ -29,6 +29,9 @@ python setup.py install
 export LD_LIBRARY_PATH= ${LD_LIBRARY_PATH}:/usr/local/MATLAB/MATLAB_Runtime/v93/runtime/glnxa64:/usr/local/MATLAB/MATLAB_Runtime/v93/bin/glnxa64:/usr/local/MATLAB/MATLAB_Runtime/v93/sys/os/glnxa64:/usr/local/MATLAB/MATLAB_Runtime/v93/sys/opengl/lib/glnxa64
 ```
 
+**5.** Proceed to [this page][link-add-stneuro] to override some files of the niftynet package with the ones we provide.
+
+[link-add-stneuro]: https://github.com/soltanianzadeh/STNeuroNet/wiki/Adding-STNeuroNet-to-the-niftynet-pipeline
 [runtime-link]: https://www.mathworks.com/products/compiler/matlab-runtime.html
 [cuda-link]: https://www.tensorflow.org/install/gpu
 [tf-install]: https://www.tensorflow.org/install/pip
