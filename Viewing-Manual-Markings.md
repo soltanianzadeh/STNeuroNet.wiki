@@ -1,5 +1,6 @@
 MATLAB is required for viewing our markings. All scripts have been validated on a Windows 10 system running MATLAB 2017b. Note that MATLAB2017b or higher is required.
 
+### Accessing the data:
 Users can access the original recordings from the following links:
 * Allen Brain Observatory: Please follow the instructions at [Allen Institute's GitHub page][ABO-link]. Recordings are located in the visual-coding-2p → ophys_movies folder of the S3 bucket and are titled as “ophys_experiment_X.h5”, where X is the experiment ID reported in our manuscript.
 
