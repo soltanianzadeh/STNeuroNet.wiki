@@ -1,4 +1,4 @@
-**1.** Install Anaconda with python 3.6
+**1.** Install Anaconda with python 3.5
 
 **2.** Launch Anaconda prompt and type the following in order (_pathoffile_ is the directory to which the provided files were downloaded to):
 ```
